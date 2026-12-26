@@ -1670,5 +1670,16 @@
         "low": 3621.4,
         "close": 3646.7,
         "volume": 61849
+    },
+    {
+        "date": "2026-12-26",
+        "timestamp": "2026-12-26 01:00:24 UTC",
+        "symbol": "XAUUSD",
+        "source_ticker": "GC=F",
+        "open": 3641.6,
+        "high": 3677.6,
+        "low": 3621.4,
+        "close": 3646.7,
+        "volume": 89293
     }
 ]
