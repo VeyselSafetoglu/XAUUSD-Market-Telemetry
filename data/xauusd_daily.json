@@ -1736,5 +1736,16 @@
         "low": NaN,
         "close": NaN,
         "volume": 6049021
+    },
+    {
+        "date": "2027-01-01",
+        "timestamp": "2027-01-01 01:50:55 UTC",
+        "symbol": "XAUUSD",
+        "source_ticker": "GLD",
+        "open": NaN,
+        "high": NaN,
+        "low": NaN,
+        "close": NaN,
+        "volume": 6111745
     }
 ]
